@@ -1,0 +1,5 @@
+[
+  { "username": "ada", "password": "admin123", "name": "Ada", "emoji": "👑", "role": "admin", "locked": false },
+  { "username": "sam", "password": "password", "name": "Sam", "emoji": "🐶", "role": "member", "locked": false },
+  { "username": "max", "password": "letmein", "name": "Max", "emoji": "😈", "role": "member", "locked": true }
+]
