@@ -1,0 +1,92 @@
+/* Styles for the login app. You can ignore this file during the demo. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #1a1a1a;
+  background-color: #f6f3ec;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.box {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  background-color: white;
+  border: 2px solid #e2dccf;
+  border-radius: 12px;
+}
+
+.box h1,
+.box h2,
+.box p {
+  margin: 0;
+}
+
+.box h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #e2dccf;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4b2e83;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background-color: #e2dccf;
+  color: #1a1a1a;
+}
+
+.error {
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #ffe3e3;
+  color: #b42318;
+}
+
+.role {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #4b2e83;
+}
+
+.locked {
+  border-color: #b42318;
+}
+
+.user-list {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
